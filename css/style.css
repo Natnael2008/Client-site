@@ -1,9 +1,11 @@
+
 /* General Page Style */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #ffffff;
     color: #333333;
+    line-height: 1.6;
 }
 
 /* Navigation Bar */
@@ -14,6 +16,7 @@ body {
 .navbar-brand {
     font-weight: bold;
     font-size: 24px;
+    color: white;
 }
 
 .nav-link {
@@ -25,11 +28,16 @@ body {
     color: #f4b6d2 !important;
 }
 
+.navbar-toggler {
+    border-color: white;
+}
+
 /* Welcome Section */
 .welcome-section {
     background-color: #40205f;
     color: white;
     padding: 100px 20px;
+    text-align: center;
 }
 
 .welcome-section h1 {
@@ -44,12 +52,16 @@ body {
 
 /* Buttons */
 .main-button {
+    display: inline-block;
     background-color: #e9a9c8;
     color: #40205f;
     padding: 12px 25px;
     border: none;
+    border-radius: 6px;
     font-weight: bold;
     margin-top: 15px;
+    text-decoration: none;
+    transition: 0.3s;
 }
 
 .main-button:hover {
@@ -62,6 +74,7 @@ body {
     background-color: #40205f;
     color: white;
     padding: 60px 20px;
+    text-align: center;
 }
 
 .page-heading h1 {
@@ -72,6 +85,7 @@ body {
 /* History Section */
 .history-section {
     background-color: #f8eaf1;
+    padding: 40px 20px;
 }
 
 /* Information Cards */
@@ -82,6 +96,7 @@ body {
     border-radius: 10px;
     border: 1px solid #eeeeee;
     height: 100%;
+    transition: 0.3s;
 }
 
 .info-card h4 {
@@ -89,9 +104,26 @@ body {
     font-weight: bold;
 }
 
+.info-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Bootstrap Cards */
+.card {
+    border-radius: 10px;
+    border: 1px solid #eeeeee;
+    height: 100%;
+}
+
+.card-title {
+    color: #40205f;
+    font-weight: bold;
+}
+
 /* Images */
 img {
     max-width: 100%;
+    height: auto;
 }
 
 /* Footer */
@@ -107,3 +139,21 @@ footer p {
     margin: 0;
 }
 
+/* Phone Screen Adjustments */
+@media (max-width: 768px) {
+    .welcome-section {
+        padding: 65px 15px;
+    }
+
+    .welcome-section h1 {
+        font-size: 32px;
+    }
+
+    .page-heading h1 {
+        font-size: 32px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
